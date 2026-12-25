@@ -42,7 +42,7 @@ Below are the required software programs and instructions for installing and usi
 
 9. Place the `members.csv` file at this repo's root directory
 
-10. Run the Python script: `python3 app.py members.csv --out ./out`
+10. Run the Python script: `python3 py/main.py members.csv --out ./out`
 
 11. Launch an HTTP server: `python3 -m http.server`
 
